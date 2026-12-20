@@ -1,0 +1,14 @@
+{
+  "idea": "Las líneas horizontales del horizonte avanzan hacia ti muy despacio; las de fuga no se mueven.",
+  "horizonte_y": 0.74,
+  "lineas": 13,
+  "curva": "y = horizonte + (alto - horizonte) * t^1.8, con t = (i + fase) / 13",
+  "opacidad": "de 14/255 en el horizonte a 40/255 abajo",
+  "vuelta_completa_s": 12,
+  "coste": "Solo cambia la franja de abajo (26 % de la pantalla): se repinta esa zona como daño, a 30 fotogramas por segundo como mucho.",
+  "se_para": [
+    "con bajo consumo visual",
+    "con batería por debajo del 20 %",
+    "si hay una ventana a pantalla completa"
+  ]
+}
