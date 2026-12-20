@@ -21,6 +21,7 @@ AEWhiteOS no se basa en otro sistema, así que aquí no hay temas para GRUB, Ply
 | `sistema/instalador/` | Tres diapositivas en español (`es/`) e inglés (`en/`), las mismas sin texto, barra lateral e imagen de bienvenida. |
 | `sistema/terminal/` | Logo en bloques Unicode: `logo.txt` sin color, `logo.ansi` con color de 24 bits y `logo_colores.txt` con marcas `$1` (sombrero) y `$2` (visor). |
 | `sistema/iconos/` | Icono del sistema en PNG de 16 a 1024, SVG, `.ico` y versiones de una tinta para barras y menús. |
+| `maquetas/` | Propuesta del escritorio en 4K: escritorio con Terminal, Monitor y Ajustes; buscador; panel rápido; diálogo de permiso; Alt+Tab. Iconos, cursor y sello son propuesta y los datos, de ejemplo. |
 | `difusion/` | Vista previa para el repositorio (1280×640), imagen para compartir enlaces (1200×630), icono del instalador y pegatina redonda. |
 
 ## Cómo usar las piezas
@@ -47,4 +48,4 @@ Las horas y fechas de las maquetas son de ejemplo.
 
 ## Regenerar
 
-Todo sale de `Pack_Desarrollo/scripts/p15_aewhiteos.py` (logo, icono, fondo principal y pantallas completas) y `p16_aewhiteos_sistema.py` (lo demás). Si se cambia algo, se cambia ahí y se vuelven a ejecutar los dos.
+Todo sale de `Pack_Desarrollo/scripts/p15_aewhiteos.py` (logo, icono, fondo principal y pantallas completas), `p16_aewhiteos_sistema.py` (piezas del sistema, fondos y difusión) y `p17_aewhiteos_maquetas.py` (maquetas). Si se cambia algo, se cambia ahí y se vuelven a ejecutar los tres, en ese orden.
