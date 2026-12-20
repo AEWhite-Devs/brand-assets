@@ -1,0 +1,154 @@
+{
+  "nombre": "AEWhiteOS",
+  "colores": {
+    "fondo": "#020617",
+    "superficie": "#0F172A",
+    "borde": "#1E293B",
+    "acento": "#6366F1",
+    "acento_oscuro": "#4F46E5",
+    "texto": "#FFFFFF",
+    "texto_secundario": "#C7D2FE",
+    "texto_terciario": "#94A3B8",
+    "fondo_claro": "#F1F5F9"
+  },
+  "tipografia": {
+    "familia": "Inter",
+    "nombre": [
+      "ExtraBold (AEWhite)",
+      "Light (OS)"
+    ],
+    "interfaz": "Regular / Medium / SemiBold",
+    "hora": "ExtraLight"
+  },
+  "nota": "Posiciones en fracción de la pantalla (0 a 1), medidas desde el centro de cada pieza.",
+  "arranque": {
+    "fondo": "arranque/fondo_<ancho>x<alto>.png; con otra resolución, color de fondo y logo encima",
+    "logo": {
+      "archivo": "arranque/logo.png",
+      "centro": [
+        0.5,
+        0.4
+      ],
+      "ancho": 0.2
+    },
+    "nombre": {
+      "archivo": "arranque/nombre.png",
+      "centro": [
+        0.5,
+        0.585
+      ],
+      "ancho": 0.22
+    },
+    "barra": {
+      "fondo": "arranque/barra_fondo.png",
+      "progreso": "arranque/barra_progreso.png",
+      "centro": [
+        0.5,
+        0.7
+      ],
+      "ancho": 0.16,
+      "alto_px_1080p": 5,
+      "nota": "Recorta barra_progreso por la derecha según el avance."
+    },
+    "carga": {
+      "fotogramas": "arranque/carga/carga_00..11.png",
+      "ms_por_fotograma": 70,
+      "centro": [
+        0.5,
+        0.7
+      ],
+      "ancho": 0.025,
+      "nota": "Úsala en vez de la barra cuando no se sabe cuánto falta."
+    }
+  },
+  "menu_arranque": {
+    "fondo": "menu_arranque/fondo_<ancho>x<alto>.png (logo y nombre ya incluidos)",
+    "lista": {
+      "izquierda": 0.3,
+      "ancho": 0.4,
+      "primera_fila": 0.42,
+      "alto_fila_px_1080p": 64,
+      "texto_px_1080p": 26,
+      "color": "#94A3B8",
+      "color_elegida": "#FFFFFF"
+    },
+    "seleccion": {
+      "archivo": "menu_arranque/seleccion.png",
+      "nota": "Se estira a lo ancho; esquinas de 10 px.",
+      "relleno": "rgba(99,102,241,0.25)",
+      "borde": "rgba(129,140,248,0.47)",
+      "marca_izquierda": "#6366F1"
+    },
+    "ayuda": {
+      "centro": [
+        0.5,
+        0.86
+      ],
+      "texto_px_1080p": 22,
+      "color": "#94A3B8"
+    }
+  },
+  "inicio_sesion": {
+    "fondo": "inicio_sesion/fondo_<ancho>x<alto>.png",
+    "hora": {
+      "centro": [
+        0.5,
+        0.13
+      ],
+      "texto_px_1080p": 120,
+      "peso": "ExtraLight",
+      "color": "#FFFFFF"
+    },
+    "fecha": {
+      "centro": [
+        0.5,
+        0.22
+      ],
+      "texto_px_1080p": 30,
+      "color": "#C7D2FE"
+    },
+    "avatar": {
+      "archivo": "inicio_sesion/avatar_por_defecto.png",
+      "centro": [
+        0.5,
+        0.45
+      ],
+      "ancho_px_1080p": 180
+    },
+    "usuario": {
+      "centro": [
+        0.5,
+        0.57
+      ],
+      "texto_px_1080p": 34,
+      "peso": "SemiBold"
+    },
+    "campo": {
+      "archivo": "inicio_sesion/campo.png",
+      "activo": "inicio_sesion/campo_activo.png",
+      "centro": [
+        0.5,
+        0.64
+      ],
+      "tamano_px_1080p": [
+        420,
+        48
+      ]
+    }
+  },
+  "instalador": {
+    "diapositivas": "instalador/diapositivas/<es|en>/diapositiva_<n>.png (1600x900)",
+    "sin_texto": "instalador/diapositivas/fondo_<n>.png",
+    "barra_lateral": "instalador/barra_lateral_320x900.png",
+    "bienvenida": "instalador/bienvenida_1200x420.png",
+    "segundos_por_diapositiva": 8
+  },
+  "terminal": {
+    "logo": "terminal/logo.txt",
+    "con_color": "terminal/logo.ansi (color verdadero de 24 bits)",
+    "colores": {
+      "1": "#FFFFFF",
+      "2": "#6366F1"
+    }
+  }
+}
