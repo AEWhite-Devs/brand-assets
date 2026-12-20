@@ -21,7 +21,12 @@ AEWhiteOS no se basa en otro sistema, así que aquí no hay temas para GRUB, Ply
 | `sistema/instalador/` | Tres diapositivas en español (`es/`) e inglés (`en/`), las mismas sin texto, barra lateral e imagen de bienvenida. |
 | `sistema/terminal/` | Logo en bloques Unicode: `logo.txt` sin color, `logo.ansi` con color de 24 bits y `logo_colores.txt` con marcas `$1` (sombrero) y `$2` (visor). |
 | `sistema/iconos/` | Icono del sistema en PNG de 16 a 1024, SVG, `.ico` y versiones de una tinta para barras y menús. |
-| `maquetas/` | Propuesta del escritorio en 4K: escritorio con Terminal, Monitor y Ajustes; buscador; panel rápido; diálogo de permiso; Alt+Tab. Iconos, cursor y sello son propuesta y los datos, de ejemplo. |
+| `maquetas/` | Propuesta del escritorio en 4K: escritorio con Terminal, Monitor y Ajustes; buscador; panel rápido; diálogo de permiso; Alt+Tab; Ficheros; editor de texto; Ajedrez; Bloques; Pinball; vista de escritorios; centro de avisos; captura de pantalla y tema claro. Los datos son de ejemplo. |
+| `pantallas/` | Pantallas del sistema en 4K: error grave del núcleo (y su versión de 80×25 en texto para cuando no hay gráficos o por el puerto serie), instalando una actualización, vuelta a la versión anterior, primer arranque en 4 pasos (idioma, usuario, red, listo), apagando, reiniciando y cambios sin guardar al apagar. |
+| `controles/` | Hoja de controles de la interfaz en tema oscuro y claro: botones, interruptores, casillas, campos, desplegables, pestañas, deslizadores, progreso, barra de título, listas, menús, avisos, globos e insignias, con todos sus estados. |
+| `recursos/` | Lo que el compositor necesita ya calculado: letras en mapa de bits (`fuentes/`), sombras 9-slice (`sombras/`), fondos ya desenfocados para el cristal (`cristal/`) y las reglas de diseño en `diseno.json`. |
+| `juegos/` | Piezas propias del ajedrez (blancas y negras) y celdas de Bloques, en SVG y PNG. |
+| `iconos/` | Pack de iconos: 33 de programas y juegos (`apps/`), 156 del sistema de un color para barra, menús y avisos (`simbolicos/`, en blanco y negro y SVG con `currentColor`), 23 de carpetas y tipos de fichero (`tipos/`) y 11 cursores con su punto activo (`cursores/`, la espera en 12 fotogramas). SVG y PNG a los tamaños de las escalas de 100 a 200 %; índice en `iconos.json` y una hoja `vista_previa_*.png` por grupo. |
 | `difusion/` | Vista previa para el repositorio (1280×640), imagen para compartir enlaces (1200×630), icono del instalador y pegatina redonda. |
 
 ## Cómo usar las piezas
@@ -31,8 +36,25 @@ AEWhiteOS no se basa en otro sistema, así que aquí no hay temas para GRUB, Ply
 - **Inicio de sesión.** El fondo no lleva nada en el centro para que se lean la hora, el usuario y el campo de la contraseña.
 - **Instalador.** Usa la carpeta `es/` o `en/` según el idioma elegido, 8 segundos por diapositiva.
 - **Terminal.** Para mostrarlo al pedir la información del sistema: imprime `logo.ansi` tal cual, o `logo.txt` si la terminal no tiene color.
+- **Letras.** Cada tamaño de `recursos/fuentes/<letra>/` trae un atlas en escala de grises (`<px>.png`, cobertura de 0 a 255) y un JSON con, para cada letra, su posición en el atlas, su desplazamiento desde la línea base (`dx`, `dy`) y su `avance`, más el ajuste entre pares en `ajuste_pares`. Para pintar: por cada letra, mezcla el color del texto con el fondo usando la cobertura como alfa y avanza el cursor. Hay Inter (Regular, Medium, SemiBold) y JetBrains Mono (Regular, Bold), las dos con licencia OFL, a los tamaños de las escalas de 100 a 200 %.
+- **Sombras.** En `recursos/sombras/sombras.json` está cuánto sobresale cada sombra (`fuera`) y dónde se corta (`corte`): las esquinas se copian tal cual, los bordes se estiran y el centro queda vacío. Hay sombra de ventana con y sin foco, panel, menú, dock y aviso, a escala 1 y 2.
+- **Cristal.** En vez de desenfocar en tiempo real, recorta `recursos/cristal/` por detrás de la barra, el dock y los paneles y pinta encima el color `cristal` de `diseno.json`.
+- **Reglas de diseño.** `recursos/diseno.json` tiene los colores de los dos temas, espaciados, radios, estilos de letra, medidas, estados de los controles y duración y curva de cada animación. Las maquetas y la hoja de controles salen de ahí.
+- **Error grave.** Lo pinta el núcleo directamente en la pantalla, sin compositor: por eso solo usa colores planos y la letra mono. El código del informe resume el error en 24 letras para poder contarlo sin enviar datos.
 
-Las horas y fechas de las maquetas son de ejemplo.
+### Formato `.aewi` (propuesta)
+
+Para leer imágenes desde el núcleo o el compositor sin descompresor, el pack de marca guarda el atlas de letras y las sombras también en `.aewi`. No se suben aquí por su peso: el sistema puede generarlos al compilar a partir de los PNG. Cabecera de 16 bytes en little-endian y luego los píxeles por filas:
+
+| Bytes | Campo |
+|---|---|
+| 0–3 | `AEWI` |
+| 4–5 | versión (1) |
+| 6–7 | formato: 1 = A8 (un byte de cobertura), 2 = BGRA8 con alfa premultiplicado |
+| 8–11 | ancho |
+| 12–15 | alto |
+
+Las horas y fechas de las maquetas son de ejemplo. «Bloques» es un juego de piezas que caen con nombre, colores y dibujo propios.
 
 ## Colores
 
@@ -48,4 +70,4 @@ Las horas y fechas de las maquetas son de ejemplo.
 
 ## Regenerar
 
-Todo sale de `Pack_Desarrollo/scripts/p15_aewhiteos.py` (logo, icono, fondo principal y pantallas completas), `p16_aewhiteos_sistema.py` (piezas del sistema, fondos y difusión) y `p17_aewhiteos_maquetas.py` (maquetas). Si se cambia algo, se cambia ahí y se vuelven a ejecutar los tres, en ese orden.
+Todo sale de `Pack_Desarrollo/scripts/`: `p15_aewhiteos.py` (logo, icono, fondo principal y pantallas completas), `p16_aewhiteos_sistema.py` (piezas del sistema, fondos y difusión), `p17_aewhiteos_maquetas.py` (primeras maquetas), `p18_aewhiteos_iconos.py` (pack de iconos), `p19_aewhiteos_recursos.py` (letras, sombras, cristal y reglas de diseño), `p20_aewhiteos_pantallas.py` (controles y pantallas del sistema) y `p21_aewhiteos_maquetas2.py` (resto de maquetas y piezas de los juegos). Si se cambia algo, se cambia ahí y se vuelven a ejecutar en ese orden.
