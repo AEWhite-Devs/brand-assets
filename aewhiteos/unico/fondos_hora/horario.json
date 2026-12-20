@@ -1,0 +1,11 @@
+{
+  "zona": "America/New_York (hora de Miami)",
+  "momentos": {
+    "amanecer": "06:00–09:00",
+    "dia": "09:00–17:00",
+    "atardecer": "17:00–20:00",
+    "noche": "20:00–06:00"
+  },
+  "transicion_min": 20,
+  "nota": "Entre un momento y el siguiente se funden durante 20 minutos. El usuario puede fijar uno."
+}
