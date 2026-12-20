@@ -1,0 +1,131 @@
+{
+  "fuentes": {
+    "inter_regular": {
+      "fichero_original": "Inter-Regular.otf",
+      "tamanos_px": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        36,
+        40,
+        48,
+        64
+      ]
+    },
+    "inter_medium": {
+      "fichero_original": "Inter-Medium.otf",
+      "tamanos_px": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        36,
+        40,
+        48,
+        64
+      ]
+    },
+    "inter_semibold": {
+      "fichero_original": "Inter-SemiBold.otf",
+      "tamanos_px": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        36,
+        40,
+        48,
+        64
+      ]
+    },
+    "mono_regular": {
+      "fichero_original": "JetBrainsMono-Regular.ttf",
+      "tamanos_px": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        36,
+        40,
+        48,
+        64
+      ]
+    },
+    "mono_bold": {
+      "fichero_original": "JetBrainsMono-Bold.ttf",
+      "tamanos_px": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        36,
+        40,
+        48,
+        64
+      ]
+    }
+  },
+  "letras": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ€…·«»—–‘’“”•▾▸↑↓←→✓✕⌘⌥⇧⏎°±×÷ŒœŠšŽžŸ",
+  "licencia": "Inter y JetBrains Mono: SIL Open Font License 1.1"
+}

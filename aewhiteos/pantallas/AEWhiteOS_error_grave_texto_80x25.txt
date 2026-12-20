@@ -1,0 +1,25 @@
+                                                                                
+  AEWhiteOS                                                                     
+                                                                                
+  EL SISTEMA SE HA DETENIDO                                                     
+  Algo falló dentro del núcleo y, para proteger tus datos, AEWhiteOS se ha      
+  parado. Lo que ya estaba guardado en el disco está a salvo.                   
+                                                                                
+  Error      PAGE_FAULT en modo núcleo                                          
+  Dirección  0xffff_8000_0012_a4c8  (lectura, página no presente)               
+  Dónde      aew_kernel::mem::heap::alloc+0x4c                                  
+  Tarea      ventanas · pid 7 · CPU 2 de 4                                      
+  Versión    B3.9 · ranura A · arrancó hace 2 h 14 min                          
+                                                                                
+  Llamadas   #0 aew_kernel::mem::heap::alloc                                    
+             #1 aew_kernel::ipc::canal::enviar                                  
+             #2 aew_kernel::sys::llamada                                        
+                                                                                
+  Código del informe:  AEW-7F3A-91C2-0D4E-B39A-2C61                             
+                                                                                
+  [R] Reiniciar ahora    [U] Guardar el informe en un USB    [D] Más detalles   
+  Se reinicia solo en 27 s                                                      
+                                                                                
+                                                                                
+                                                                                
+                                                                                

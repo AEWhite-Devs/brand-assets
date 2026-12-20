@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "unidad": "Píxeles a escala 1 (100 %). Multiplicar por la escala de la interfaz y redondear.",
+  "colores": {
+    "oscuro": {
+      "fondo": "#020617",
+      "superficie": "#0F172A",
+      "superficie_2": "#1E293B",
+      "cuerpo": "#0B1222",
+      "borde": "#1E293B",
+      "borde_suave": "rgba(255,255,255,0.08)",
+      "texto": "#FFFFFF",
+      "texto_2": "#C7D2FE",
+      "texto_3": "#94A3B8",
+      "texto_desactivado": "#64748B",
+      "acento": "#6366F1",
+      "acento_encima": "#818CF8",
+      "acento_pulsado": "#4F46E5",
+      "acento_suave": "rgba(99,102,241,0.20)",
+      "peligro": "#F87171",
+      "aviso": "#FBBF24",
+      "correcto": "#34D399",
+      "info": "#60A5FA",
+      "cristal": "rgba(15,23,42,0.60)",
+      "cristal_barra": "rgba(2,6,23,0.55)",
+      "velo": "rgba(2,6,23,0.45)",
+      "seleccion_texto": "rgba(99,102,241,0.35)",
+      "foco": "#818CF8"
+    },
+    "claro": {
+      "fondo": "#F1F5F9",
+      "superficie": "#FFFFFF",
+      "superficie_2": "#F8FAFC",
+      "cuerpo": "#FFFFFF",
+      "borde": "#E2E8F0",
+      "borde_suave": "rgba(15,23,42,0.08)",
+      "texto": "#0F172A",
+      "texto_2": "#334155",
+      "texto_3": "#64748B",
+      "texto_desactivado": "#94A3B8",
+      "acento": "#4F46E5",
+      "acento_encima": "#6366F1",
+      "acento_pulsado": "#4338CA",
+      "acento_suave": "rgba(79,70,229,0.12)",
+      "peligro": "#DC2626",
+      "aviso": "#D97706",
+      "correcto": "#059669",
+      "info": "#2563EB",
+      "cristal": "rgba(255,255,255,0.70)",
+      "cristal_barra": "rgba(255,255,255,0.65)",
+      "velo": "rgba(15,23,42,0.25)",
+      "seleccion_texto": "rgba(79,70,229,0.22)",
+      "foco": "#4F46E5"
+    }
+  },
+  "espaciado": {
+    "xs": 4,
+    "s": 8,
+    "m": 12,
+    "l": 16,
+    "xl": 24,
+    "xxl": 32
+  },
+  "radios": {
+    "pequeno": 6,
+    "control": 9,
+    "tarjeta": 12,
+    "ventana": 12,
+    "panel": 18,
+    "dock": 22,
+    "redondo": 999
+  },
+  "letra": {
+    "familia": "Inter",
+    "familia_mono": "JetBrains Mono",
+    "estilos": {
+      "titulo_grande": {
+        "tamano": 32,
+        "peso": 600,
+        "alto_linea": 40
+      },
+      "titulo": {
+        "tamano": 22,
+        "peso": 600,
+        "alto_linea": 28
+      },
+      "subtitulo": {
+        "tamano": 16,
+        "peso": 600,
+        "alto_linea": 22
+      },
+      "cuerpo": {
+        "tamano": 14,
+        "peso": 400,
+        "alto_linea": 20
+      },
+      "control": {
+        "tamano": 13,
+        "peso": 500,
+        "alto_linea": 18
+      },
+      "pequeno": {
+        "tamano": 12,
+        "peso": 400,
+        "alto_linea": 16
+      },
+      "etiqueta": {
+        "tamano": 11,
+        "peso": 600,
+        "alto_linea": 14
+      },
+      "mono": {
+        "tamano": 13,
+        "peso": 400,
+        "alto_linea": 20,
+        "familia": "JetBrains Mono"
+      }
+    }
+  },
+  "medidas": {
+    "barra_superior": 30,
+    "barra_titulo": 38,
+    "boton_titulo": 32,
+    "dock_icono": 52,
+    "control_alto": 32,
+    "control_alto_grande": 40,
+    "interruptor": [
+      40,
+      22
+    ],
+    "casilla": 18,
+    "barra_desplazamiento": {
+      "fina": 4,
+      "encima": 8
+    },
+    "icono_simbolico": 16,
+    "icono_menu": 18,
+    "aviso_ancho": 372,
+    "menu_ancho_min": 200,
+    "objetivo_minimo_raton": 24
+  },
+  "estados": {
+    "normal": {
+      "opacidad": 1.0
+    },
+    "encima": {
+      "aclarar": 0.06,
+      "nota": "superponer blanco al 6 % (oscuro) o negro al 4 % (claro)"
+    },
+    "pulsado": {
+      "oscurecer": 0.08,
+      "escala": 0.98
+    },
+    "desactivado": {
+      "opacidad": 0.45,
+      "cursor": "no_permitido"
+    },
+    "foco": {
+      "anillo": 2,
+      "separacion": 2,
+      "color": "foco",
+      "solo_con_teclado": true
+    },
+    "seleccionado": {
+      "fondo": "acento_suave",
+      "borde": "acento"
+    }
+  },
+  "sombras": {
+    "ventana_activa": "recursos/sombras/ventana_activa@<escala>x.png",
+    "ventana": "recursos/sombras/ventana@<escala>x.png",
+    "panel": "recursos/sombras/panel@<escala>x.png",
+    "menu": "recursos/sombras/menu@<escala>x.png",
+    "dock": "recursos/sombras/dock@<escala>x.png",
+    "aviso": "recursos/sombras/aviso@<escala>x.png"
+  },
+  "cristal": {
+    "desenfoque": 22,
+    "fichero": "recursos/cristal/cristal_<fondo>_<ancho>x<alto>.jpg",
+    "nota": "Recortar el fondo desenfocado por detrás de la barra, el dock y los paneles y pintar encima el color 'cristal'."
+  },
+  "animaciones": {
+    "curvas": {
+      "salida": [
+        0.2,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "entrada": [
+        0.4,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "suave": [
+        0.4,
+        0.0,
+        0.2,
+        1.0
+      ]
+    },
+    "duraciones_ms": {
+      "encima": 80,
+      "pulsar": 60,
+      "abrir_ventana": 150,
+      "cerrar_ventana": 120,
+      "minimizar": 180,
+      "menu": 100,
+      "panel": 160,
+      "aviso_entrar": 220,
+      "aviso_salir": 160,
+      "cambiar_escritorio": 240,
+      "cursor_espera_fotograma": 70
+    },
+    "abrir_ventana": {
+      "desde_escala": 0.96,
+      "desde_opacidad": 0.0,
+      "curva": "salida"
+    },
+    "cerrar_ventana": {
+      "hasta_escala": 0.97,
+      "hasta_opacidad": 0.0,
+      "curva": "entrada"
+    },
+    "sin_animaciones": "Si el usuario las desactiva, los cambios son instantáneos salvo el cursor de espera."
+  }
+}
