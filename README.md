@@ -21,6 +21,7 @@ Logos, iconos e imágenes oficiales de **AEWhite Devs** listos para usar en webs
 | `redes/` | Fotos de perfil y portadas: LinkedIn, X, YouTube, Discord, Facebook e Instagram. |
 | `web/` | Imagen para compartir enlaces (Open Graph 1200×630) y pantalla de carga. |
 | `tiendas/` | Google Play (icono, gráfico destacado, encabezado) y App Store (icono). |
+| `aewhiteos/` | AEWhiteOS: logo, icono, fondos de pantalla (escritorio hasta 4K y móvil), pantalla de arranque y de bloqueo. |
 
 ## Usar desde una web
 
