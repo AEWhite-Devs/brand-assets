@@ -22,7 +22,9 @@
         36,
         40,
         48,
-        64
+        60,
+        64,
+        96
       ]
     },
     "inter_medium": {
@@ -69,11 +71,27 @@
         28,
         30,
         32,
+        34,
         36,
         40,
+        45,
         48,
-        64
+        64,
+        68
       ]
+    },
+    "inter_extralight": {
+      "fichero_original": "Inter-ExtraLight.otf",
+      "tamanos_px": [
+        120,
+        160,
+        195,
+        240,
+        260,
+        390
+      ],
+      "letras": " 0123456789:?",
+      "uso": "La hora grande del bloqueo y del inicio de sesión."
     },
     "mono_regular": {
       "fichero_original": "JetBrainsMono-Regular.ttf",
