@@ -1,0 +1,257 @@
+{
+  "como_se_usa": "La imagen va alrededor de la ventana: 'fuera' es cuánto sobresale por cada lado. 'corte' son los márgenes del 9-slice medidos desde cada borde de la imagen: las esquinas se copian tal cual, los bordes se estiran a lo largo y el centro queda vacío (lo tapa la ventana). Negro con alfa premultiplicado. Para ventanas más pequeñas que 'ventana_minima', reducir la imagen entera.",
+  "sombras": {
+    "ventana_activa@1x": {
+      "radio": 12,
+      "ancho": 288,
+      "alto": 304,
+      "fuera": {
+        "izquierda": 56,
+        "arriba": 56,
+        "derecha": 56,
+        "abajo": 72
+      },
+      "corte": {
+        "izquierda": 142,
+        "arriba": 150,
+        "derecha": 142,
+        "abajo": 150
+      },
+      "ventana_minima": [
+        176,
+        176
+      ]
+    },
+    "ventana_activa@2x": {
+      "radio": 24,
+      "ancho": 560,
+      "alto": 592,
+      "fuera": {
+        "izquierda": 110,
+        "arriba": 110,
+        "derecha": 110,
+        "abajo": 142
+      },
+      "corte": {
+        "izquierda": 278,
+        "arriba": 294,
+        "derecha": 278,
+        "abajo": 294
+      },
+      "ventana_minima": [
+        340,
+        340
+      ]
+    },
+    "ventana@1x": {
+      "radio": 12,
+      "ancho": 204,
+      "alto": 214,
+      "fuera": {
+        "izquierda": 38,
+        "arriba": 38,
+        "derecha": 38,
+        "abajo": 48
+      },
+      "corte": {
+        "izquierda": 100,
+        "arriba": 105,
+        "derecha": 100,
+        "abajo": 105
+      },
+      "ventana_minima": [
+        128,
+        128
+      ]
+    },
+    "ventana@2x": {
+      "radio": 24,
+      "ancho": 392,
+      "alto": 412,
+      "fuera": {
+        "izquierda": 74,
+        "arriba": 74,
+        "derecha": 74,
+        "abajo": 94
+      },
+      "corte": {
+        "izquierda": 194,
+        "arriba": 204,
+        "derecha": 194,
+        "abajo": 204
+      },
+      "ventana_minima": [
+        244,
+        244
+      ]
+    },
+    "panel@1x": {
+      "radio": 18,
+      "ancho": 272,
+      "alto": 286,
+      "fuera": {
+        "izquierda": 50,
+        "arriba": 50,
+        "derecha": 50,
+        "abajo": 64
+      },
+      "corte": {
+        "izquierda": 134,
+        "arriba": 141,
+        "derecha": 134,
+        "abajo": 141
+      },
+      "ventana_minima": [
+        172,
+        172
+      ]
+    },
+    "panel@2x": {
+      "radio": 36,
+      "ancho": 528,
+      "alto": 556,
+      "fuera": {
+        "izquierda": 98,
+        "arriba": 98,
+        "derecha": 98,
+        "abajo": 126
+      },
+      "corte": {
+        "izquierda": 262,
+        "arriba": 276,
+        "derecha": 262,
+        "abajo": 276
+      },
+      "ventana_minima": [
+        332,
+        332
+      ]
+    },
+    "menu@1x": {
+      "radio": 10,
+      "ancho": 168,
+      "alto": 174,
+      "fuera": {
+        "izquierda": 32,
+        "arriba": 32,
+        "derecha": 32,
+        "abajo": 38
+      },
+      "corte": {
+        "izquierda": 82,
+        "arriba": 85,
+        "derecha": 82,
+        "abajo": 85
+      },
+      "ventana_minima": [
+        104,
+        104
+      ]
+    },
+    "menu@2x": {
+      "radio": 20,
+      "ancho": 320,
+      "alto": 332,
+      "fuera": {
+        "izquierda": 62,
+        "arriba": 62,
+        "derecha": 62,
+        "abajo": 74
+      },
+      "corte": {
+        "izquierda": 158,
+        "arriba": 164,
+        "derecha": 158,
+        "abajo": 164
+      },
+      "ventana_minima": [
+        196,
+        196
+      ]
+    },
+    "dock@1x": {
+      "radio": 22,
+      "ancho": 196,
+      "alto": 204,
+      "fuera": {
+        "izquierda": 32,
+        "arriba": 32,
+        "derecha": 32,
+        "abajo": 40
+      },
+      "corte": {
+        "izquierda": 96,
+        "arriba": 100,
+        "derecha": 96,
+        "abajo": 100
+      },
+      "ventana_minima": [
+        132,
+        132
+      ]
+    },
+    "dock@2x": {
+      "radio": 44,
+      "ancho": 376,
+      "alto": 392,
+      "fuera": {
+        "izquierda": 62,
+        "arriba": 62,
+        "derecha": 62,
+        "abajo": 78
+      },
+      "corte": {
+        "izquierda": 186,
+        "arriba": 194,
+        "derecha": 186,
+        "abajo": 194
+      },
+      "ventana_minima": [
+        252,
+        252
+      ]
+    },
+    "aviso@1x": {
+      "radio": 16,
+      "ancho": 212,
+      "alto": 222,
+      "fuera": {
+        "izquierda": 38,
+        "arriba": 38,
+        "derecha": 38,
+        "abajo": 48
+      },
+      "corte": {
+        "izquierda": 104,
+        "arriba": 109,
+        "derecha": 104,
+        "abajo": 109
+      },
+      "ventana_minima": [
+        136,
+        136
+      ]
+    },
+    "aviso@2x": {
+      "radio": 32,
+      "ancho": 408,
+      "alto": 428,
+      "fuera": {
+        "izquierda": 74,
+        "arriba": 74,
+        "derecha": 74,
+        "abajo": 94
+      },
+      "corte": {
+        "izquierda": 202,
+        "arriba": 212,
+        "derecha": 202,
+        "abajo": 212
+      },
+      "ventana_minima": [
+        260,
+        260
+      ]
+    }
+  }
+}
