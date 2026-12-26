@@ -137,7 +137,96 @@
     "icono_menu": 18,
     "aviso_ancho": 372,
     "menu_ancho_min": 200,
-    "objetivo_minimo_raton": 24
+    "objetivo_minimo_raton": 24,
+    "maquetas": {
+      "barra": {
+        "margen": 18,
+        "sello_ancho": 26,
+        "resaltado_radio": 7,
+        "escritorios_punto": 7,
+        "escritorios_actual": 18,
+        "escritorios_hueco": 7
+      },
+      "dock": {
+        "hueco": 12,
+        "margen": 10,
+        "bajo_iconos": 18,
+        "borde_pantalla": 12,
+        "punto": 4
+      },
+      "buscador": {
+        "ancho": 680,
+        "fila_escribir": 64,
+        "grupo": 26,
+        "resultado": 52,
+        "pie": 42,
+        "margen": 10,
+        "icono": 32,
+        "radio": 18
+      },
+      "panel_rapido": {
+        "ancho": 384,
+        "borde_pantalla": 16,
+        "bajo_barra": 10,
+        "margen": 18,
+        "hueco": 10,
+        "red_alto": 76,
+        "casilla_alto": 66,
+        "tarjeta_alto": 92
+      },
+      "panel_reloj": {
+        "ancho": 400,
+        "borde_pantalla": 12,
+        "bajo_barra": 10,
+        "margen": 20,
+        "tarjeta_hora_alto": 64,
+        "fila_dato": 26,
+        "fila_dia": 36,
+        "dia_circulo": 30
+      },
+      "alt_tab": {
+        "miniatura": [
+          304,
+          194
+        ],
+        "hueco": 20,
+        "margen": 26,
+        "bajo_miniatura": 44
+      },
+      "inicio_sesion": {
+        "nota": "Con la pantalla a 1080 de alto; en otras, en proporción al alto.",
+        "hora_letra": 120,
+        "fecha_letra": 30,
+        "usuario_letra": 34,
+        "campo_letra": 20,
+        "avatar": 180,
+        "avatar_y": 396,
+        "campo": [
+          420,
+          48
+        ],
+        "campo_y": 667,
+        "campo_radio": 10,
+        "nombre": [
+          200,
+          26
+        ],
+        "nombre_y": 1002,
+        "sello": [
+          200,
+          48
+        ],
+        "sello_y": 932
+      },
+      "bloqueo": {
+        "nota": "Con la pantalla a 1080 de alto; en otras, en proporción al alto.",
+        "hora_letra": 195,
+        "fecha_letra": 48,
+        "margen": 230,
+        "hora_base_y": 337,
+        "fecha_base_y": 430
+      }
+    }
   },
   "estados": {
     "normal": {

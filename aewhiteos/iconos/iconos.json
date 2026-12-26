@@ -68,6 +68,10 @@
       "nombre": "Calculadora",
       "grupo": "programas"
     },
+    "mando": {
+      "nombre": "Mando",
+      "grupo": "programas"
+    },
     "calendario": {
       "nombre": "Calendario",
       "grupo": "programas"
