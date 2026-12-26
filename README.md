@@ -22,6 +22,9 @@ Logos, iconos e imágenes oficiales de **AEWhite Devs** listos para usar en webs
 | `web/` | Imagen para compartir enlaces (Open Graph 1200×630) y pantalla de carga. |
 | `tiendas/` | Google Play (icono, gráfico destacado, encabezado) y App Store (icono). |
 | `aewhiteos/` | AEWhiteOS: logo, icono, fondos, piezas del sistema (arranque, menú de arranque, inicio de sesión, instalador, terminal e iconos), pack de iconos (programas, sistema, tipos de fichero y cursores), controles de la interfaz, pantallas del sistema, recursos para el compositor (letras en mapa de bits, sombras, cristal y reglas de diseño), maquetas, piezas de los juegos, lo que solo tiene AEWhiteOS (sello del sistema, sombrero de carga, fondos según la hora…) y material de difusión. Ver su `LEEME.md`. |
+| `freedoom/` | Datos de otros, sin cambiar: [Freedoom](https://freedoom.github.io) 0.13.0, para «Doom» de AEWhiteOS. Licencia BSD (`COPYING.txt`). |
+| `librequake/` | Datos de otros, sin cambiar: [LibreQuake](https://github.com/lavenderdotpet/LibreQuake) 0.09-beta y su código QuakeC. Sus licencias (BSD y GPL 2), dentro del zip, en `docs/`. |
+| `openttd/` | Datos de otros, sin cambiar, para «Comarca» de AEWhiteOS: OpenGFX 8.0 y OpenMSX 0.4.2 (GPL 2, con su código en `fuentes/`) y OpenSFX 1.0.3 (CC BY-SA 3.0). Cada uno, con su `license.txt`. |
 
 ## Usar desde una web
 
