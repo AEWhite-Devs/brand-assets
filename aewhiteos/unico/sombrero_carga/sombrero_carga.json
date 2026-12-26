@@ -1,0 +1,11 @@
+{
+  "espera": {
+    "fotogramas": 12,
+    "ms_por_fotograma": 70,
+    "uso": "cursor de espera grande, arranque sin progreso conocido"
+  },
+  "progreso": {
+    "uso": "arranque, actualización e instalador: llenar el visor de izquierda a derecha",
+    "como": "Pintar el sombrero y el visor en #1E293B; encima, el visor en índigo recortado a la fracción hecha. Con los SVG se puede generar cualquier punto intermedio."
+  }
+}

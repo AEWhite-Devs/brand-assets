@@ -1,0 +1,954 @@
+{
+  "apps": {
+    "terminal": {
+      "nombre": "Terminal",
+      "grupo": "sistema"
+    },
+    "monitor": {
+      "nombre": "Monitor",
+      "grupo": "sistema"
+    },
+    "ajustes": {
+      "nombre": "Ajustes",
+      "grupo": "sistema"
+    },
+    "ficheros": {
+      "nombre": "Ficheros",
+      "grupo": "sistema"
+    },
+    "ventanas": {
+      "nombre": "Escritorio",
+      "grupo": "sistema"
+    },
+    "escritorios": {
+      "nombre": "Escritorios",
+      "grupo": "sistema"
+    },
+    "buscador": {
+      "nombre": "Buscador",
+      "grupo": "sistema"
+    },
+    "programas": {
+      "nombre": "Programas",
+      "grupo": "sistema"
+    },
+    "reloj": {
+      "nombre": "Reloj",
+      "grupo": "sistema"
+    },
+    "actualizaciones": {
+      "nombre": "Actualizaciones",
+      "grupo": "sistema"
+    },
+    "instalador": {
+      "nombre": "Instalador",
+      "grupo": "sistema"
+    },
+    "ayuda": {
+      "nombre": "Ayuda",
+      "grupo": "sistema"
+    },
+    "grabador": {
+      "nombre": "Grabador de pantalla",
+      "grupo": "sistema"
+    },
+    "captura": {
+      "nombre": "Captura de pantalla",
+      "grupo": "sistema"
+    },
+    "texto": {
+      "nombre": "Editor de texto",
+      "grupo": "programas"
+    },
+    "imagenes": {
+      "nombre": "Imágenes",
+      "grupo": "programas"
+    },
+    "calculadora": {
+      "nombre": "Calculadora",
+      "grupo": "programas"
+    },
+    "mando": {
+      "nombre": "Mando",
+      "grupo": "programas"
+    },
+    "calendario": {
+      "nombre": "Calendario",
+      "grupo": "programas"
+    },
+    "navegador": {
+      "nombre": "Navegador",
+      "grupo": "programas"
+    },
+    "reproductor": {
+      "nombre": "Reproductor",
+      "grupo": "programas"
+    },
+    "notas": {
+      "nombre": "Notas",
+      "grupo": "programas"
+    },
+    "ajedrez": {
+      "nombre": "Ajedrez",
+      "grupo": "juegos"
+    },
+    "bloques": {
+      "nombre": "Bloques",
+      "grupo": "juegos"
+    },
+    "pinball": {
+      "nombre": "Pinball",
+      "grupo": "juegos"
+    },
+    "registros": {
+      "nombre": "Registros",
+      "grupo": "sistema"
+    },
+    "discos": {
+      "nombre": "Discos",
+      "grupo": "sistema"
+    },
+    "paquetes": {
+      "nombre": "Paquetes",
+      "grupo": "sistema"
+    },
+    "red": {
+      "nombre": "Red",
+      "grupo": "sistema"
+    },
+    "copias": {
+      "nombre": "Copias de seguridad",
+      "grupo": "sistema"
+    },
+    "informes": {
+      "nombre": "Informes de errores",
+      "grupo": "sistema"
+    },
+    "minas": {
+      "nombre": "Minas",
+      "grupo": "juegos"
+    },
+    "serpiente": {
+      "nombre": "Serpiente",
+      "grupo": "juegos"
+    },
+    "solitario": {
+      "nombre": "Solitario",
+      "grupo": "juegos"
+    }
+  },
+  "simbolicos": {
+    "wifi_3": {
+      "nombre": "Wi-Fi, señal alta",
+      "grupo": "estado"
+    },
+    "wifi_2": {
+      "nombre": "Wi-Fi, señal media",
+      "grupo": "estado"
+    },
+    "wifi_1": {
+      "nombre": "Wi-Fi, señal baja",
+      "grupo": "estado"
+    },
+    "wifi_0": {
+      "nombre": "Wi-Fi sin señal",
+      "grupo": "estado"
+    },
+    "wifi_desactivado": {
+      "nombre": "Wi-Fi desactivado",
+      "grupo": "estado"
+    },
+    "cable": {
+      "nombre": "Red por cable",
+      "grupo": "estado"
+    },
+    "cable_desconectado": {
+      "nombre": "Cable desconectado",
+      "grupo": "estado"
+    },
+    "volumen_silencio": {
+      "nombre": "Silencio",
+      "grupo": "estado"
+    },
+    "volumen_1": {
+      "nombre": "Volumen bajo",
+      "grupo": "estado"
+    },
+    "volumen_2": {
+      "nombre": "Volumen medio",
+      "grupo": "estado"
+    },
+    "volumen_3": {
+      "nombre": "Volumen alto",
+      "grupo": "estado"
+    },
+    "bateria_0": {
+      "nombre": "Batería vacía",
+      "grupo": "estado"
+    },
+    "bateria_25": {
+      "nombre": "Batería al 25 %",
+      "grupo": "estado"
+    },
+    "bateria_50": {
+      "nombre": "Batería al 50 %",
+      "grupo": "estado"
+    },
+    "bateria_75": {
+      "nombre": "Batería al 75 %",
+      "grupo": "estado"
+    },
+    "bateria_100": {
+      "nombre": "Batería llena",
+      "grupo": "estado"
+    },
+    "bateria_cargando": {
+      "nombre": "Cargando",
+      "grupo": "estado"
+    },
+    "brillo": {
+      "nombre": "Brillo",
+      "grupo": "estado"
+    },
+    "brillo_bajo": {
+      "nombre": "Brillo bajo",
+      "grupo": "estado"
+    },
+    "avisos": {
+      "nombre": "Avisos",
+      "grupo": "estado"
+    },
+    "avisos_nuevos": {
+      "nombre": "Avisos nuevos",
+      "grupo": "estado"
+    },
+    "no_molestar": {
+      "nombre": "No molestar",
+      "grupo": "estado"
+    },
+    "grabando": {
+      "nombre": "Grabando",
+      "grupo": "estado"
+    },
+    "camara": {
+      "nombre": "Cámara",
+      "grupo": "estado"
+    },
+    "camara_apagada": {
+      "nombre": "Cámara apagada",
+      "grupo": "estado"
+    },
+    "microfono": {
+      "nombre": "Micrófono",
+      "grupo": "estado"
+    },
+    "microfono_apagado": {
+      "nombre": "Micrófono apagado",
+      "grupo": "estado"
+    },
+    "pantalla_compartida": {
+      "nombre": "Pantalla capturada",
+      "grupo": "estado"
+    },
+    "bluetooth": {
+      "nombre": "Bluetooth",
+      "grupo": "estado"
+    },
+    "usb": {
+      "nombre": "USB",
+      "grupo": "estado"
+    },
+    "actualizacion": {
+      "nombre": "Actualización disponible",
+      "grupo": "estado"
+    },
+    "apagar": {
+      "nombre": "Apagar",
+      "grupo": "energia"
+    },
+    "reiniciar": {
+      "nombre": "Reiniciar",
+      "grupo": "energia"
+    },
+    "suspender": {
+      "nombre": "Suspender",
+      "grupo": "energia"
+    },
+    "cerrar_sesion": {
+      "nombre": "Cerrar sesión",
+      "grupo": "energia"
+    },
+    "bloquear": {
+      "nombre": "Bloquear",
+      "grupo": "energia"
+    },
+    "desbloquear": {
+      "nombre": "Desbloquear",
+      "grupo": "energia"
+    },
+    "usuario": {
+      "nombre": "Usuario",
+      "grupo": "energia"
+    },
+    "usuarios": {
+      "nombre": "Usuarios",
+      "grupo": "energia"
+    },
+    "escudo": {
+      "nombre": "Seguridad",
+      "grupo": "seguridad"
+    },
+    "escudo_ok": {
+      "nombre": "Protegido",
+      "grupo": "seguridad"
+    },
+    "escudo_alerta": {
+      "nombre": "Riesgo de seguridad",
+      "grupo": "seguridad"
+    },
+    "llave": {
+      "nombre": "Clave",
+      "grupo": "seguridad"
+    },
+    "chip_seguridad": {
+      "nombre": "TPM",
+      "grupo": "seguridad"
+    },
+    "firma": {
+      "nombre": "Verificado",
+      "grupo": "seguridad"
+    },
+    "cerrar": {
+      "nombre": "Cerrar",
+      "grupo": "ventanas"
+    },
+    "minimizar": {
+      "nombre": "Minimizar",
+      "grupo": "ventanas"
+    },
+    "maximizar": {
+      "nombre": "Maximizar",
+      "grupo": "ventanas"
+    },
+    "restaurar": {
+      "nombre": "Restaurar",
+      "grupo": "ventanas"
+    },
+    "pantalla_completa": {
+      "nombre": "Pantalla completa",
+      "grupo": "ventanas"
+    },
+    "salir_pantalla_completa": {
+      "nombre": "Salir de pantalla completa",
+      "grupo": "ventanas"
+    },
+    "ajustar_izquierda": {
+      "nombre": "Ajustar a la izquierda",
+      "grupo": "ventanas"
+    },
+    "ajustar_derecha": {
+      "nombre": "Ajustar a la derecha",
+      "grupo": "ventanas"
+    },
+    "ajustar_cuarto": {
+      "nombre": "Ajustar a un cuarto",
+      "grupo": "ventanas"
+    },
+    "ventanas": {
+      "nombre": "Ventanas",
+      "grupo": "ventanas"
+    },
+    "escritorios": {
+      "nombre": "Escritorios",
+      "grupo": "ventanas"
+    },
+    "fijar": {
+      "nombre": "Fijar",
+      "grupo": "ventanas"
+    },
+    "flecha_arriba": {
+      "nombre": "Arriba",
+      "grupo": "navegacion"
+    },
+    "flecha_abajo": {
+      "nombre": "Abajo",
+      "grupo": "navegacion"
+    },
+    "flecha_izquierda": {
+      "nombre": "Atrás",
+      "grupo": "navegacion"
+    },
+    "flecha_derecha": {
+      "nombre": "Adelante",
+      "grupo": "navegacion"
+    },
+    "chevron_arriba": {
+      "nombre": "Subir",
+      "grupo": "navegacion"
+    },
+    "chevron_abajo": {
+      "nombre": "Desplegar",
+      "grupo": "navegacion"
+    },
+    "chevron_izquierda": {
+      "nombre": "Anterior",
+      "grupo": "navegacion"
+    },
+    "chevron_derecha": {
+      "nombre": "Siguiente",
+      "grupo": "navegacion"
+    },
+    "inicio": {
+      "nombre": "Inicio",
+      "grupo": "navegacion"
+    },
+    "menu": {
+      "nombre": "Menú",
+      "grupo": "navegacion"
+    },
+    "mas_opciones": {
+      "nombre": "Más opciones",
+      "grupo": "navegacion"
+    },
+    "mas_opciones_vertical": {
+      "nombre": "Más opciones (vertical)",
+      "grupo": "navegacion"
+    },
+    "buscar": {
+      "nombre": "Buscar",
+      "grupo": "navegacion"
+    },
+    "filtrar": {
+      "nombre": "Filtrar",
+      "grupo": "navegacion"
+    },
+    "ordenar": {
+      "nombre": "Ordenar",
+      "grupo": "navegacion"
+    },
+    "vista_lista": {
+      "nombre": "Vista de lista",
+      "grupo": "navegacion"
+    },
+    "vista_cuadricula": {
+      "nombre": "Vista de cuadrícula",
+      "grupo": "navegacion"
+    },
+    "anadir": {
+      "nombre": "Añadir",
+      "grupo": "acciones"
+    },
+    "quitar": {
+      "nombre": "Quitar",
+      "grupo": "acciones"
+    },
+    "aceptar": {
+      "nombre": "Aceptar",
+      "grupo": "acciones"
+    },
+    "editar": {
+      "nombre": "Editar",
+      "grupo": "acciones"
+    },
+    "papelera": {
+      "nombre": "Papelera",
+      "grupo": "acciones"
+    },
+    "copiar": {
+      "nombre": "Copiar",
+      "grupo": "acciones"
+    },
+    "pegar": {
+      "nombre": "Pegar",
+      "grupo": "acciones"
+    },
+    "cortar": {
+      "nombre": "Cortar",
+      "grupo": "acciones"
+    },
+    "guardar": {
+      "nombre": "Guardar",
+      "grupo": "acciones"
+    },
+    "abrir": {
+      "nombre": "Abrir",
+      "grupo": "acciones"
+    },
+    "descargar": {
+      "nombre": "Descargar",
+      "grupo": "acciones"
+    },
+    "subir": {
+      "nombre": "Subir",
+      "grupo": "acciones"
+    },
+    "recargar": {
+      "nombre": "Recargar",
+      "grupo": "acciones"
+    },
+    "deshacer": {
+      "nombre": "Deshacer",
+      "grupo": "acciones"
+    },
+    "rehacer": {
+      "nombre": "Rehacer",
+      "grupo": "acciones"
+    },
+    "enlace": {
+      "nombre": "Enlace",
+      "grupo": "acciones"
+    },
+    "ver": {
+      "nombre": "Ver",
+      "grupo": "acciones"
+    },
+    "ocultar": {
+      "nombre": "Ocultar",
+      "grupo": "acciones"
+    },
+    "acercar": {
+      "nombre": "Acercar",
+      "grupo": "acciones"
+    },
+    "alejar": {
+      "nombre": "Alejar",
+      "grupo": "acciones"
+    },
+    "ajustes": {
+      "nombre": "Ajustes",
+      "grupo": "acciones"
+    },
+    "favorito": {
+      "nombre": "Favorito",
+      "grupo": "acciones"
+    },
+    "terminal": {
+      "nombre": "Terminal",
+      "grupo": "acciones"
+    },
+    "codigo": {
+      "nombre": "Código",
+      "grupo": "acciones"
+    },
+    "captura": {
+      "nombre": "Captura",
+      "grupo": "acciones"
+    },
+    "internet": {
+      "nombre": "Internet",
+      "grupo": "acciones"
+    },
+    "info": {
+      "nombre": "Información",
+      "grupo": "avisos"
+    },
+    "aviso": {
+      "nombre": "Aviso",
+      "grupo": "avisos"
+    },
+    "error": {
+      "nombre": "Error",
+      "grupo": "avisos"
+    },
+    "pregunta": {
+      "nombre": "Pregunta",
+      "grupo": "avisos"
+    },
+    "correcto": {
+      "nombre": "Correcto",
+      "grupo": "avisos"
+    },
+    "fichero": {
+      "nombre": "Fichero",
+      "grupo": "ficheros"
+    },
+    "fichero_texto": {
+      "nombre": "Fichero de texto",
+      "grupo": "ficheros"
+    },
+    "fichero_imagen": {
+      "nombre": "Imagen",
+      "grupo": "ficheros"
+    },
+    "fichero_programa": {
+      "nombre": "Programa",
+      "grupo": "ficheros"
+    },
+    "paquete": {
+      "nombre": "Paquete",
+      "grupo": "ficheros"
+    },
+    "carpeta": {
+      "nombre": "Carpeta",
+      "grupo": "ficheros"
+    },
+    "carpeta_abierta": {
+      "nombre": "Carpeta abierta",
+      "grupo": "ficheros"
+    },
+    "carpeta_sistema": {
+      "nombre": "Carpeta del sistema",
+      "grupo": "ficheros"
+    },
+    "disco": {
+      "nombre": "Disco",
+      "grupo": "ficheros"
+    },
+    "pendrive": {
+      "nombre": "Pendrive",
+      "grupo": "ficheros"
+    },
+    "pantalla": {
+      "nombre": "Pantalla",
+      "grupo": "hardware"
+    },
+    "teclado": {
+      "nombre": "Teclado",
+      "grupo": "hardware"
+    },
+    "raton": {
+      "nombre": "Ratón",
+      "grupo": "hardware"
+    },
+    "cpu": {
+      "nombre": "Procesador",
+      "grupo": "hardware"
+    },
+    "memoria": {
+      "nombre": "Memoria",
+      "grupo": "hardware"
+    },
+    "red": {
+      "nombre": "Red",
+      "grupo": "hardware"
+    },
+    "reloj": {
+      "nombre": "Reloj",
+      "grupo": "tiempo"
+    },
+    "calendario": {
+      "nombre": "Calendario",
+      "grupo": "tiempo"
+    },
+    "alarma": {
+      "nombre": "Alarma",
+      "grupo": "tiempo"
+    },
+    "temporizador": {
+      "nombre": "Temporizador",
+      "grupo": "tiempo"
+    },
+    "reproducir": {
+      "nombre": "Reproducir",
+      "grupo": "multimedia"
+    },
+    "pausa": {
+      "nombre": "Pausa",
+      "grupo": "multimedia"
+    },
+    "detener": {
+      "nombre": "Detener",
+      "grupo": "multimedia"
+    },
+    "siguiente": {
+      "nombre": "Siguiente pista",
+      "grupo": "multimedia"
+    },
+    "anterior": {
+      "nombre": "Pista anterior",
+      "grupo": "multimedia"
+    },
+    "grabar": {
+      "nombre": "Grabar",
+      "grupo": "multimedia"
+    },
+    "modo_avion": {
+      "nombre": "Modo avión",
+      "grupo": "estado"
+    },
+    "idioma": {
+      "nombre": "Idioma",
+      "grupo": "estado"
+    },
+    "teclado_idioma": {
+      "nombre": "Distribución del teclado",
+      "grupo": "estado"
+    },
+    "auriculares": {
+      "nombre": "Auriculares",
+      "grupo": "estado"
+    },
+    "impresora": {
+      "nombre": "Impresora",
+      "grupo": "hardware"
+    },
+    "mando": {
+      "nombre": "Mando de juego",
+      "grupo": "hardware"
+    },
+    "gpu": {
+      "nombre": "Gráfica",
+      "grupo": "hardware"
+    },
+    "temperatura": {
+      "nombre": "Temperatura",
+      "grupo": "hardware"
+    },
+    "ventilador": {
+      "nombre": "Ventilador",
+      "grupo": "hardware"
+    },
+    "accesibilidad": {
+      "nombre": "Accesibilidad",
+      "grupo": "acciones"
+    },
+    "ahorro_energia": {
+      "nombre": "Ahorro de energía",
+      "grupo": "energia"
+    },
+    "tema": {
+      "nombre": "Tema claro u oscuro",
+      "grupo": "acciones"
+    },
+    "compartir": {
+      "nombre": "Compartir",
+      "grupo": "acciones"
+    },
+    "historial": {
+      "nombre": "Historial",
+      "grupo": "acciones"
+    },
+    "etiqueta": {
+      "nombre": "Etiqueta",
+      "grupo": "acciones"
+    },
+    "adjunto": {
+      "nombre": "Adjunto",
+      "grupo": "acciones"
+    },
+    "enviar": {
+      "nombre": "Enviar",
+      "grupo": "acciones"
+    },
+    "sincronizar": {
+      "nombre": "Sincronizar",
+      "grupo": "acciones"
+    },
+    "informe": {
+      "nombre": "Informe de error",
+      "grupo": "avisos"
+    },
+    "registro": {
+      "nombre": "Registro",
+      "grupo": "ficheros"
+    },
+    "wifi_protegida": {
+      "nombre": "Wi-Fi protegida",
+      "grupo": "estado"
+    },
+    "escritorio_nuevo": {
+      "nombre": "Escritorio nuevo",
+      "grupo": "ventanas"
+    },
+    "pantallas": {
+      "nombre": "Varias pantallas",
+      "grupo": "hardware"
+    },
+    "huella_sello": {
+      "nombre": "Firmado por AEWhite",
+      "grupo": "seguridad"
+    },
+    "modo_juego": {
+      "nombre": "Modo juego",
+      "grupo": "energia"
+    }
+  },
+  "tipos": {
+    "carpeta": {
+      "nombre": "Carpeta"
+    },
+    "carpeta_datos": {
+      "nombre": "Carpeta de datos"
+    },
+    "carpeta_sistema": {
+      "nombre": "Carpeta del sistema"
+    },
+    "fichero": {
+      "nombre": "Fichero"
+    },
+    "texto": {
+      "nombre": "Texto"
+    },
+    "imagen": {
+      "nombre": "Imagen"
+    },
+    "programa": {
+      "nombre": "Programa"
+    },
+    "paquete": {
+      "nombre": "Paquete"
+    },
+    "desconocido": {
+      "nombre": "Tipo desconocido"
+    },
+    "disco": {
+      "nombre": "Disco"
+    },
+    "pendrive": {
+      "nombre": "Pendrive"
+    },
+    "papelera": {
+      "nombre": "Papelera"
+    },
+    "papelera_llena": {
+      "nombre": "Papelera con cosas"
+    },
+    "audio": {
+      "nombre": "Audio"
+    },
+    "video": {
+      "nombre": "Vídeo"
+    },
+    "comprimido": {
+      "nombre": "Comprimido"
+    },
+    "codigo": {
+      "nombre": "Código"
+    },
+    "fuente": {
+      "nombre": "Fuente"
+    },
+    "configuracion": {
+      "nombre": "Configuración"
+    },
+    "carpeta_documentos": {
+      "nombre": "Documentos"
+    },
+    "carpeta_imagenes": {
+      "nombre": "Imágenes"
+    },
+    "carpeta_descargas": {
+      "nombre": "Descargas"
+    },
+    "carpeta_juegos": {
+      "nombre": "Juegos"
+    }
+  },
+  "cursores": {
+    "flecha": {
+      "nombre": "Normal",
+      "punto_activo_32": [
+        6.5,
+        4.5
+      ]
+    },
+    "texto": {
+      "nombre": "Texto",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "mano": {
+      "nombre": "Enlace o botón",
+      "punto_activo_32": [
+        15,
+        5
+      ]
+    },
+    "mover": {
+      "nombre": "Mover",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "redimensionar_horizontal": {
+      "nombre": "Redimensionar a lo ancho",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "redimensionar_vertical": {
+      "nombre": "Redimensionar a lo alto",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "redimensionar_diagonal": {
+      "nombre": "Redimensionar en diagonal ↘",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "redimensionar_diagonal_inversa": {
+      "nombre": "Redimensionar en diagonal ↙",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "espera": {
+      "nombre": "Espera",
+      "punto_activo_32": [
+        16,
+        16
+      ],
+      "fotogramas": "espera_00..11, 70 ms cada uno"
+    },
+    "no_permitido": {
+      "nombre": "No permitido",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    },
+    "cruz": {
+      "nombre": "Precisión",
+      "punto_activo_32": [
+        16,
+        16
+      ]
+    }
+  },
+  "tamanos": {
+    "apps": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      256,
+      512
+    ],
+    "simbolicos": [
+      16,
+      20,
+      24,
+      30,
+      32,
+      36,
+      48
+    ],
+    "tipos": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      256
+    ],
+    "cursores": [
+      32,
+      40,
+      48,
+      64
+    ]
+  },
+  "nota": "Los simbólicos van en blanco (tema oscuro) y negro (tema claro); sus SVG usan currentColor para teñirlos. El punto activo de los cursores está en la rejilla de 32: multiplicar por tamaño/32."
+}
